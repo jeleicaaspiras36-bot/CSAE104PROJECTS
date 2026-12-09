@@ -1,5 +1,4 @@
 
-
 :root {
     --brand: #1d4e89;
     --brand-soft: #e0ecf8;
@@ -10,14 +9,8 @@
     --radius: 8px;
 }
 
-
 * {
     box-sizing: border-box;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
 }
 
 body {
@@ -31,12 +24,10 @@ body {
     gap: 16px;
 }
 
-
 header {
     background: var(--brand);
     color: white;
     padding: 16px 24px;
-
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -44,10 +35,22 @@ header {
     gap: 8px 24px;
 }
 
-header h1 {
-    margin: 0;
+.school-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
+.school-logo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
 
 nav ul {
     display: flex;
@@ -58,10 +61,6 @@ nav ul {
     padding: 0;
 }
 
-nav li {
-    margin: 0;
-}
-
 nav a {
     color: white;
     text-decoration: none;
@@ -70,7 +69,6 @@ nav a {
 nav a:hover {
     text-decoration: underline;
 }
-
 
 main {
     max-width: 1100px;
@@ -90,7 +88,6 @@ main {
     border: 1px solid var(--border);
     border-radius: var(--radius);
     padding: 16px;
-    margin-bottom: 0;
 }
 
 .notice h2 {
@@ -112,7 +109,6 @@ main {
     gap: 8px;
 }
 
-
 #submit {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -122,6 +118,7 @@ main {
 }
 
 input, select, textarea {
+    display: block;
     width: 100%;
     max-width: 100%;
     padding: 8px;
@@ -130,12 +127,9 @@ input, select, textarea {
     font: inherit;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
+input:focus, select:focus, textarea:focus {
     outline: 3px solid var(--brand);
 }
-
 
 button {
     background: var(--brand);
@@ -151,25 +145,22 @@ button:hover {
     background: #163b69;
 }
 
-
 aside {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
     padding: 20px;
     margin: 0 16px;
+    overflow-x: auto;
 }
 
 aside h2 {
     color: var(--brand);
 }
 
-
 table {
     border-collapse: collapse;
     width: 100%;
-    display: block;
-    overflow-x: auto;
     background: var(--surface);
 }
 
@@ -183,33 +174,18 @@ th {
     background: var(--brand-soft);
 }
 
-
 footer {
     text-align: center;
     padding: 16px;
 }
-
-/* Step 4: Tablet - 2 Columns */
 
 @media (min-width: 600px) {
     .notices {
         grid-template-columns: repeat(2, 1fr);
     }
 }
-.school-logo {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.school-logo img {
-    width: 70px;
-    height: 70px;
-    object-fit: contain;
-}
 
 @media (min-width: 960px) {
-
     body {
         grid-template-columns: 1fr 300px;
         grid-template-areas:
@@ -240,4 +216,4 @@ footer {
     .notices {
         grid-template-columns: repeat(3, 1fr);
     }
-  }
+    }
