@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Anduyan National High School</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="school-logo">
+        <img src="Logo.png" alt="ANHS School Logo">
+        <h1>Anduyan National High School</h1>
+    </div>
+
+    <nav aria-label="Main">
+        <ul>
+            <li><a href="#notices">School Notices</a></li>
+            <li><a href="#deadlines">Deadlines</a></li>
+            <li><a href="#submit">Post a Notice</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h2>Latest School Announcements</h2>
+
+    <section class="notices" id="notices">
+
+        <article class="notice">
+            <h2>Class Suspension Announcement</h2>
+            <p class="meta">
+                <time datetime="2026-10-12">12 October 2026</time>
+                <span class="tag">General</span>
+            </p>
+            <p>Please stay updated regarding class suspension announcements.</p>
+        </article>
+
+        <article class="notice">
+            <h2>School Clean-Up Drive</h2>
+            <p class="meta">
+                <time datetime="2026-10-12">12 October 2026</time>
+                <span class="tag">Event</span>
+            </p>
+            <p>Students are encouraged to participate in keeping the school clean.</p>
+        </article>
+
+        <article class="notice">
+            <h2>Library Schedule</h2>
+            <p class="meta">
+                <time datetime="2026-10-12">12 October 2026</time>
+                <span class="tag">Academic</span>
+            </p>
+            <p>Students may visit the school library during designated hours.</p>
+        </article>
+
+        <article class="notice">
+            <h2>Academic Activities</h2>
+            <p class="meta">
+                <time datetime="2026-10-15">15 October 2026</time>
+                <span class="tag">Academic</span>
+            </p>
+            <p>Students are reminded to complete and submit their academic activities on time.</p>
+        </article>
+
+        <article class="notice">
+            <h2>Classroom Cleanliness</h2>
+            <p class="meta">
+                <time datetime="2026-10-16">16 October 2026</time>
+                <span class="tag">General</span>
+            </p>
+            <p>All students are encouraged to maintain cleanliness in their classrooms.</p>
+        </article>
+
+        <article class="notice">
+            <h2>School Organization Meeting</h2>
+            <p class="meta">
+                <time datetime="2026-10-18">18 October 2026</time>
+                <span class="tag">Event</span>
+            </p>
+            <p>Organization members are encouraged to attend the scheduled meeting.</p>
+        </article>
+
+    </section>
+
+    <section id="submit">
+        <h2>Post a School Notice</h2>
+
+        <form action="#" method="post">
+
+            <p>
+                <label for="title">Title</label>
+                <input type="text" id="title" name="title"
+                       required maxlength="100">
+            </p>
+
+            <p>
+                <label for="category">Category</label>
+                <select id="category" name="category">
+                    <option value="academic">Academic</option>
+                    <option value="event">Event</option>
+                    <option value="general">General</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date">
+            </p>
+
+            <p>
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          rows="4" required></textarea>
+            </p>
+
+            <p>
+                <label for="email">Your email</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <button type="submit">Post Notice</button>
+        </form>
+    </section>
+</main>
+
+<aside id="deadlines">
+    <h2>Upcoming School Deadlines</h2>
+
+    <table>
+        <caption>School Activities and Deadlines</caption>
+
+        <thead>
+            <tr>
+                <th>Activity</th>
+                <th>Deadline</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Academic Activities</td>
+                <td>15 October 2026</td>
+            </tr>
+            <tr>
+                <td>Classroom Cleanliness</td>
+                <td>16 October 2026</td>
+            </tr>
+            <tr>
+                <td>Organization Meeting</td>
+                <td>18 October 2026</td>
+            </tr>
+        </tbody>
+    </table>
+</aside>
+
+<footer>
+    <p>&copy; 2026 Anduyan National High School. All rights reserved.</p>
+</footer>
+
+</body>
+  </html>
