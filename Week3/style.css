@@ -1,4 +1,5 @@
 
+/* General Settings */
 :root {
     --brand: #1d4e89;
     --brand-soft: #e0ecf8;
@@ -13,26 +14,33 @@
     box-sizing: border-box;
 }
 
-body {
-    font-family: system-ui, sans-serif;
-    font-size: 1rem;
-    line-height: 1.5;
-    margin: 0;
-    background: var(--page);
-    color: var(--text);
-    display: grid;
-    gap: 16px;
+html {
+    scroll-behavior: smooth;
 }
 
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--page);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Header */
 header {
     background: var(--brand);
     color: white;
-    padding: 16px 24px;
+    padding: 20px 5%;
     display: flex;
-    flex-wrap: wrap;
-    align-items: center;
     justify-content: space-between;
-    gap: 8px 24px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .school-logo {
@@ -42,102 +50,146 @@ header {
 }
 
 .school-logo img {
-    width: 70px;
-    height: 70px;
+    width: 65px;
+    height: 65px;
     object-fit: contain;
+    background: white;
+    border-radius: 50%;
 }
 
-header h1 {
+.school-logo h1 {
+    font-size: 22px;
     margin: 0;
-    font-size: 1.5rem;
 }
 
+/* Navigation */
 nav ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px 16px;
+    gap: 20px;
     list-style: none;
-    margin: 0;
     padding: 0;
+    margin: 0;
 }
 
 nav a {
     color: white;
     text-decoration: none;
+    font-weight: bold;
 }
 
 nav a:hover {
     text-decoration: underline;
 }
 
+/* Main Content */
 main {
     max-width: 1100px;
-    width: 100%;
-    margin: 24px auto;
-    padding: 0 16px;
+    width: 90%;
+    margin: 30px auto;
 }
 
+.main-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--brand);
+}
+
+/* Notices Grid */
 .notices {
     display: grid;
-    gap: 16px;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
 .notice {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
 }
 
 .notice h2 {
     color: var(--brand);
+    font-size: 19px;
+    margin-top: 0;
+}
+
+.notice p {
+    margin-bottom: 0;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 13px;
+    color: #52606d;
 }
 
 .tag {
     background: var(--brand-soft);
     color: var(--brand);
-    border-radius: 4px;
-    padding: 2px 8px;
-    font-size: 0.85rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-weight: bold;
 }
 
-.meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-}
-
-#submit {
-    background: var(--surface);
+/* Submit Form */
+.submit-section {
+    background: white;
+    padding: 25px;
+    margin-top: 35px;
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 20px;
-    margin-top: 24px;
 }
 
-input, select, textarea {
+.submit-section h2 {
+    color: var(--brand);
+}
+
+form p {
+    margin-bottom: 18px;
+}
+
+label {
     display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input,
+select,
+textarea {
     width: 100%;
-    max-width: 100%;
-    padding: 8px;
+    padding: 11px;
     border: 1px solid var(--border);
-    border-radius: 4px;
+    border-radius: 5px;
     font: inherit;
 }
 
-input:focus, select:focus, textarea:focus {
-    outline: 3px solid var(--brand);
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--brand);
+    border-color: var(--brand);
 }
 
 button {
     background: var(--brand);
     color: white;
-    border: 0;
-    border-radius: var(--radius);
-    padding: 10px 20px;
-    font: inherit;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
     cursor: pointer;
 }
 
@@ -145,13 +197,15 @@ button:hover {
     background: #163b69;
 }
 
+/* Deadlines */
 aside {
-    background: var(--surface);
+    max-width: 1100px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 20px;
-    margin: 0 16px;
-    overflow-x: auto;
 }
 
 aside h2 {
@@ -159,61 +213,84 @@ aside h2 {
 }
 
 table {
-    border-collapse: collapse;
     width: 100%;
-    background: var(--surface);
+    border-collapse: collapse;
 }
 
-th, td {
+caption {
+    padding: 10px;
+    font-weight: bold;
+}
+
+th,
+td {
     border: 1px solid var(--border);
-    padding: 8px;
+    padding: 12px;
     text-align: left;
 }
 
 th {
     background: var(--brand-soft);
+    color: var(--brand);
 }
 
+/* Footer */
 footer {
+    background: var(--brand);
+    color: white;
     text-align: center;
-    padding: 16px;
+    padding: 18px;
+    margin-top: 35px;
 }
 
-@media (min-width: 600px) {
+/* Tablet */
+@media (max-width: 900px) {
     .notices {
         grid-template-columns: repeat(2, 1fr);
     }
-}
-
-@media (min-width: 960px) {
-    body {
-        grid-template-columns: 1fr 300px;
-        grid-template-areas:
-            "header header"
-            "main aside"
-            "footer footer";
-    }
 
     header {
-        grid-area: header;
-        padding: 24px 32px;
+        flex-direction: column;
+        text-align: center;
     }
 
-    main {
-        grid-area: main;
+    .school-logo {
+        justify-content: center;
     }
+}
 
-    aside {
-        grid-area: aside;
-        margin: 24px 16px 24px 0;
-        align-self: start;
-    }
-
-    footer {
-        grid-area: footer;
-    }
-
+/* Mobile */
+@media (max-width: 600px) {
     .notices {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: 1fr;
     }
-  }
+
+    .school-logo {
+        flex-direction: column;
+    }
+
+    .school-logo h1 {
+        font-size: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    main,
+    aside {
+        width: 92%;
+    }
+
+    .submit-section {
+        padding: 18px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
