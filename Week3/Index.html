@@ -1,39 +1,40 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>Anduyan National High School</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <!-- Header -->
     <header>
+
         <div class="school-logo">
-            <img src="Logo.png" alt="ANHS School Logo">
-            <h1>Anduyan National High School</h1>
-        </div>
+    <img src="Logo.png" alt="ANHS School Logo">
+    <h1>Anduyan National High School</h1>
+</div>
 
         <!-- Navigation -->
-        <nav aria-label="Main Navigation">
+        <nav aria-label="Main">
             <ul>
                 <li><a href="#notices">School Notices</a></li>
                 <li><a href="#deadlines">Deadlines</a></li>
                 <li><a href="#submit">Post a Notice</a></li>
             </ul>
         </nav>
+
     </header>
 
     <!-- Main Content -->
     <main>
 
-        <h2 class="main-title">Latest School Announcements</h2>
+        <h2>Latest School Announcements</h2>
 
-        <!-- School Notices -->
         <section class="notices" id="notices">
 
             <article class="notice">
@@ -93,20 +94,20 @@
         </section>
 
         <!-- Post Notice Form -->
-        <section id="submit" class="submit-section">
+        <section id="submit">
 
             <h2>Post a School Notice</h2>
 
             <form action="#" method="post">
 
                 <p>
-                    <label for="title">Title</label>
+                    <label for="title">Title</label><br>
                     <input type="text" id="title" name="title"
                            required maxlength="100">
                 </p>
 
                 <p>
-                    <label for="category">Category</label>
+                    <label for="category">Category</label><br>
                     <select id="category" name="category">
                         <option value="academic">Academic</option>
                         <option value="event">Event</option>
@@ -115,24 +116,25 @@
                 </p>
 
                 <p>
-                    <label for="date">Date</label>
+                    <label for="date">Date</label><br>
                     <input type="date" id="date" name="date">
                 </p>
 
                 <p>
-                    <label for="message">Message</label>
+                    <label for="message">Message</label><br>
                     <textarea id="message" name="message"
                               rows="4" required></textarea>
                 </p>
 
                 <p>
-                    <label for="email">Your Email</label>
+                    <label for="email">Your email</label><br>
                     <input type="email" id="email" name="email" required>
                 </p>
 
                 <button type="submit">Post Notice</button>
 
             </form>
+
         </section>
 
     </main>
@@ -143,39 +145,9 @@
         <h2>Upcoming School Deadlines</h2>
 
         <table>
+
             <caption>School Activities and Deadlines</caption>
 
             <thead>
                 <tr>
-                    <th>Activity</th>
-                    <th>Deadline</th>
-                </tr>
-            </thead>
-
-            <tbody>
-                <tr>
-                    <td>Academic Activities</td>
-                    <td>15 October 2026</td>
-                </tr>
-
-                <tr>
-                    <td>Classroom Cleanliness</td>
-                    <td>16 October 2026</td>
-                </tr>
-
-                <tr>
-                    <td>Organization Meeting</td>
-                    <td>18 October 2026</td>
-                </tr>
-            </tbody>
-        </table>
-
-    </aside>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Anduyan National High School. All rights reserved.</p>
-    </footer>
-
-</body>
-</html>
+                    <th sc
