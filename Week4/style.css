@@ -1,12 +1,15 @@
+
 :root {
-    --brand: #294B3A;
-    --brand-soft: #F0E5CC;
+    --brand: #07552F;
+    --brand-dark: #063D25;
+    --brand-light: #E3F0D5;
+    --accent: #E6C84A;
     --surface: #FFFFFF;
-    --page: #F3EBDD;
-    --text: #453D30;
-    --card-text: #453D30;
-    --border: #E1D7C5;
-    --radius: 8px;
+    --page: #F8F6E8;
+    --text: #172C20;
+    --muted: #68756B;
+    --border: #E2E8DC;
+    --radius: 16px;
 }
 
 * {
@@ -19,160 +22,189 @@ html {
 
 body {
     margin: 0;
-    font-family: system-ui, Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background: var(--page);
     color: var(--text);
+    line-height: 1.6;
 }
 
 /* HEADER */
 
 .header {
-    background: var(--brand);
+    background: linear-gradient(120deg, #063D25, #08723D);
     color: white;
-    padding: 16px 5%;
+    padding: 20px 5%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
     flex-wrap: wrap;
+    border-bottom: 4px solid var(--accent);
 }
 
 .school-brand {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 15px;
 }
 
 .school-logo {
-    width: 65px;
-    height: 65px;
+    width: 80px;
+    height: 80px;
     object-fit: contain;
     border-radius: 50%;
     background: white;
+    padding: 4px;
+    border: 3px solid var(--accent);
 }
 
 .school-brand h2 {
     margin: 0;
-    font-size: 20px;
+    font-size: 25px;
+    font-weight: 700;
 }
 
 .school-brand p {
-    margin: 4px 0 0;
-    font-size: 13px;
-    color: #E8E2D5;
+    margin: 2px 0 0;
+    font-size: 15px;
+    color: #E6F0E7;
+    font-style: italic;
 }
 
 .account-buttons {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 .account-btn {
     display: inline-block;
-    padding: 9px 15px;
-    border: 1px solid white;
-    border-radius: var(--radius);
+    padding: 10px 17px;
+    border: 1px solid var(--accent);
+    border-radius: 10px;
     background: transparent;
     color: white;
     text-decoration: none;
     font-size: 14px;
+    font-weight: 600;
     cursor: pointer;
     font-family: inherit;
+    transition: 0.3s;
 }
 
 .account-btn:hover {
-    background: var(--brand-soft);
-    color: var(--brand);
+    background: var(--accent);
+    color: var(--brand-dark);
 }
 
 /* NAVIGATION */
 
 .navigation {
-    background: var(--surface);
-    padding: 14px 5%;
+    background: #FFFDF3;
+    padding: 16px 5%;
     display: flex;
     justify-content: center;
-    gap: 30px;
+    align-items: center;
+    gap: 35px;
     flex-wrap: wrap;
     border-bottom: 1px solid var(--border);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
 }
 
 .navigation a {
-    color: var(--brand);
+    color: var(--brand-dark);
     text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
+    font-weight: 700;
+    font-size: 15px;
+    transition: 0.3s;
 }
 
 .navigation a:hover {
-    color: #718B62;
+    color: #70A84A;
 }
 
 /* SEARCH BAR */
 
 .search-container {
-    max-width: 900px;
-    margin: 22px auto;
+    max-width: 1100px;
+    margin: 25px auto;
     padding: 0 20px;
 }
 
 .search-container input {
     width: 100%;
-    padding: 13px 16px;
+    padding: 15px 18px;
     border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--surface);
+    border-radius: 12px;
+    background: white;
     color: var(--text);
     font-size: 15px;
     outline: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
 }
 
 .search-container input:focus {
     border-color: var(--brand);
+    box-shadow: 0 0 0 3px rgba(7,85,47,0.10);
 }
 
 /* MAIN CONTENT */
 
 main {
-    width: min(1100px, 92%);
+    width: min(1200px, 94%);
     margin: 0 auto;
-    padding-bottom: 35px;
+    padding-bottom: 45px;
 }
 
 section {
-    scroll-margin-top: 20px;
+    scroll-margin-top: 25px;
 }
 
+/* WELCOME SECTION */
+
 .welcome-section {
-    background: var(--brand);
+    background: linear-gradient(
+        120deg,
+        rgba(4,58,32,0.98),
+        rgba(9,100,54,0.88)
+    );
     color: white;
-    padding: 35px;
+    padding: 50px 35px;
     margin-bottom: 25px;
-    border-radius: var(--radius);
+    border-radius: 20px;
+    border-bottom: 6px solid var(--accent);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
 }
 
 .welcome-section h1 {
     margin-top: 0;
-    font-size: 30px;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
 }
 
 .welcome-section p {
-    line-height: 1.6;
+    line-height: 1.8;
+    font-size: 16px;
 }
+
+/* CONTENT SECTIONS */
 
 .content-section {
     background: var(--surface);
-    padding: 25px;
+    padding: 28px;
     margin-bottom: 25px;
     border: 1px solid var(--border);
-    border-radius: var(--radius);
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
 }
 
 .content-section h2 {
-    color: var(--brand);
+    color: var(--brand-dark);
     margin-top: 0;
     margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: 800;
 }
 
 /* LATEST NOTICES */
@@ -180,18 +212,27 @@ section {
 .notices-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 15px;
+    gap: 18px;
+    padding: 0;
+    margin: 0;
 }
 
 .notices-grid li {
     list-style: none;
-    background: var(--surface);
-    color: var(--card-text);
+    background: #FFFFFF;
+    color: var(--text);
     border: 1px solid var(--border);
-    border-left: 5px solid var(--brand);
-    border-radius: var(--radius);
-    padding: 18px;
-    line-height: 1.6;
+    border-left: 7px solid #24834B;
+    border-radius: 14px;
+    padding: 22px;
+    line-height: 1.7;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.notices-grid li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.10);
 }
 
 /* UPCOMING DEADLINES */
@@ -199,24 +240,33 @@ section {
 .deadline-list {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 15px;
+    gap: 18px;
 }
 
 .deadline-item {
-    background: var(--brand-soft);
-    padding: 18px;
-    border-radius: var(--radius);
-    border: 1px solid var(--border);
+    background: linear-gradient(135deg, #F2F5DE, #FFFDF3);
+    padding: 22px;
+    border-radius: 16px;
+    border: 1px solid #DCE7CB;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.deadline-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.09);
 }
 
 .deadline-item h3 {
     margin-top: 0;
     color: var(--brand);
+    font-size: 18px;
 }
 
 .deadline-item p {
     margin-bottom: 0;
-    line-height: 1.5;
+    line-height: 1.7;
+    color: var(--muted);
 }
 
 /* POST A NOTICE FORM */
@@ -224,11 +274,11 @@ section {
 #postForm {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 12px;
 }
 
 #postForm label {
-    font-weight: 600;
+    font-weight: 700;
     color: var(--text);
     margin-top: 8px;
 }
@@ -237,50 +287,55 @@ section {
 #postForm select,
 #postForm textarea {
     width: 100%;
-    padding: 12px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--surface);
+    padding: 14px;
+    border: 1px solid #D9E0D8;
+    border-radius: 11px;
+    background: #FFFFFF;
     color: var(--text);
     font: inherit;
+    transition: 0.3s;
 }
 
 #postForm textarea {
-    min-height: 120px;
+    min-height: 130px;
     resize: vertical;
 }
 
 #postForm input:focus,
 #postForm select:focus,
 #postForm textarea:focus {
-    outline: 2px solid var(--brand-soft);
+    outline: none;
     border-color: var(--brand);
+    box-shadow: 0 0 0 3px rgba(7,85,47,0.10);
 }
 
 #postForm button {
-    margin-top: 12px;
-    padding: 12px;
-    background: var(--brand);
+    margin-top: 15px;
+    padding: 15px;
+    background: linear-gradient(120deg, #07552F, #087A42);
     color: white;
     border: none;
-    border-radius: var(--radius);
-    font-size: 15px;
-    font-weight: 600;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
     cursor: pointer;
+    transition: 0.3s;
 }
 
 #postForm button:hover {
-    background: #203B2E;
+    background: var(--brand-dark);
+    transform: translateY(-2px);
 }
 
 /* FOOTER */
 
 footer {
-    background: var(--brand);
+    background: linear-gradient(120deg, #063D25, #08723D);
     color: white;
     text-align: center;
-    padding: 18px;
-    font-size: 13px;
+    padding: 25px;
+    font-size: 14px;
+    border-top: 4px solid var(--accent);
 }
 
 footer p {
@@ -303,4 +358,92 @@ footer p {
 
 @media (min-width: 900px) {
     .notices-grid {
-        grid-template-columns: r
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .deadline-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content-section {
+        padding: 32px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 599px) {
+    .header {
+        padding: 16px;
+        justify-content: center;
+    }
+
+    .school-brand {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .school-logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .school-brand h2 {
+        font-size: 17px;
+    }
+
+    .school-brand p {
+        font-size: 12px;
+    }
+
+    .account-buttons {
+        justify-content: center;
+    }
+
+    .account-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .navigation {
+        gap: 15px;
+        padding: 14px 10px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .search-container {
+        margin: 18px auto;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .welcome-section {
+        padding: 30px 22px;
+    }
+
+    .welcome-section h1 {
+        font-size: 28px;
+    }
+
+    .content-section {
+        padding: 20px;
+    }
+
+    .content-section h2 {
+        font-size: 21px;
+    }
+
+    .notices-grid,
+    .deadline-list {
+        grid-template-columns: 1fr;
+    }
+
+    #postForm button {
+        width: 100%;
+    }
+    }
