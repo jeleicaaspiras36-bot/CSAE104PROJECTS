@@ -541,3 +541,90 @@ footer p {
         width: 100%;
     }
         }
+/* DARK MODE */
+body.dark-mode {
+    background: #151D19;
+    color: #F1F5F2;
+}
+
+body.dark-mode .navigation,
+body.dark-mode .content-section,
+body.dark-mode .search-container input {
+    background: #24332B;
+    color: #F1F5F2;
+}
+
+body.dark-mode .navigation a {
+    color: #B8E5C6;
+}
+
+body.dark-mode .about-section {
+    background: #392A34;
+    border-color: #D77FA2;
+}
+
+body.dark-mode .about-text h2 {
+    color: #FFB7D0;
+}
+
+body.dark-mode .notices-section {
+    background: #24332B;
+}
+
+body.dark-mode .notices-grid li {
+    background: #30483A;
+    color: white;
+    border-color: #4B8B60;
+}
+
+body.dark-mode .notices-grid li:nth-child(even) {
+    background: #493440;
+    border-color: #D77FA2;
+}
+
+body.dark-mode .deadlines-section {
+    background: #24332B;
+}
+
+body.dark-mode .deadline-item {
+    background: #4A4227;
+    color: white;
+}
+
+body.dark-mode .deadline-item:nth-child(even) {
+    background: #493440;
+}
+
+body.dark-mode .deadline-item h3,
+body.dark-mode .deadline-date {
+    color: #FFE58A;
+}
+
+body.dark-mode #postForm input,
+body.dark-mode #postForm select,
+body.dark-mode #postForm textarea {
+    background: #304138;
+    color: white;
+    border-color: #61776A;
+}
+
+body.dark-mode #postForm label {
+    color: #B8E5C6;
+}
+
+body.dark-mode .post-description {
+    color: #E0EAE3;
+}
+
+body.dark-mode footer {
+    background: #0C3322;
+}
+
+body.dark-mode .view-all {
+    background: #30483A;
+    color: white;
+}
+
+body.dark-mode .search-container input::placeholder {
+    color: #C4CEC7;
+}
