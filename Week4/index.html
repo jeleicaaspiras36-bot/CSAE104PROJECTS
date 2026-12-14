@@ -1,0 +1,178 @@
+ <!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Notices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="school-brand">
+            <img
+                src="ANHS.png"
+                alt="Aringay National High School Logo"
+                class="school-logo"
+            >
+
+            <div>
+                <h2>Aringay National High School</h2>
+                <p>Campus Notices Board</p>
+            </div>
+        </div>
+
+        <!-- ACCOUNT BUTTONS -->
+        <div class="account-buttons">
+
+            <a
+                href="register.html"
+                id="registerLink"
+                class="account-btn"
+            >
+                Register
+            </a>
+
+            <a
+                href="login.html"
+                id="loginLink"
+                class="account-btn"
+            >
+                Login
+            </a>
+
+            <button
+                id="logout"
+                class="account-btn logout-btn"
+                hidden
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#notices">Notices</a>
+        <a href="#deadlines">Deadlines</a>
+        <a href="#post">Post a Notice</a>
+    </nav>
+
+    <!-- SEARCH BAR -->
+    <div class="search-container">
+        <input
+            type="search"
+            id="search"
+            placeholder="Search notices and announcements..."
+        >
+    </div>
+
+    <main>
+
+        <!-- HOME -->
+        <section id="home" class="welcome-section">
+            <h1>Campus Notices</h1>
+            <p>Welcome, <span id="welcome"></span>!</p>
+            <p>
+                Stay updated with the latest school announcements
+                and deadlines.
+            </p>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="content-section">
+            <h2>About Us</h2>
+            <p>
+                Campus Notices is a school announcement platform
+                where students and school personnel can view
+                important notices, upcoming deadlines, and updates.
+            </p>
+        </section>
+
+        <!-- NOTICES -->
+        <section id="notices" class="content-section">
+            <h2>Latest Notices</h2>
+            <div id="list" class="notices-grid"></div>
+        </section>
+
+        <!-- DEADLINES -->
+<section id="deadlines" class="content-section">
+    <h2>Upcoming Deadlines</h2>
+
+    <div class="deadline-list">
+
+        <div class="deadline-item">
+            <h3>New School ID Application</h3>
+            <p>Application of new School ID's deadline is upcoming.</p>
+            <p class="deadline-date">Deadline: January 20, 2027</p>
+        </div>
+
+        <div class="deadline-item">
+            <h3>New School Uniform Measurements</h3>
+            <p>Schedule for student uniform measurements.</p>
+            <p class="deadline-date">Deadline: January 20, 2027</p>
+        </div>
+
+    </div>
+</section>
+
+        <!-- POST A NOTICE -->
+        <section id="post" class="content-section">
+            <h2>Post a Notice</h2>
+
+            <form id="postForm">
+
+                <label for="title">Title</label>
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter notice title"
+                >
+
+                <label for="category">Category</label>
+                <select id="category">
+                    <option>Academic</option>
+                    <option>General</option>
+                    <option>Event</option>
+                </select>
+
+                <label for="date">Date</label>
+                <input type="date" id="date">
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    placeholder="Write your announcement"
+                ></textarea>
+
+                <label for="email">Your Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                >
+
+                <button type="submit">Post Notice</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Aringay National High School</p>
+        <p>Campus Notices Board</p>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+
+</body>
+  </html>
