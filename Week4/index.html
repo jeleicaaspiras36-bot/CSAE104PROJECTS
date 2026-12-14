@@ -1,4 +1,5 @@
- <!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6,57 +7,26 @@
     <title>Campus Notices</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- HEADER -->
     <header class="header">
-
         <div class="school-brand">
-            <img
-                src="Logo.png"
-                alt="Anduyan National High School Logo"
-                class="school-logo"
-            >
-
+            <img src="Logo.png"
+                 alt="Anduyan National High School Logo"
+                 class="school-logo">
             <div>
                 <h2>Anduyan National High School</h2>
                 <p>Campus Notices Board</p>
             </div>
         </div>
 
-        <!-- ACCOUNT BUTTONS -->
         <div class="account-buttons">
-
-            <a
-                href="register.html"
-                id="registerLink"
-                class="account-btn"
-            >
-                Register
-            </a>
-
-            <a
-                href="login.html"
-                id="loginLink"
-                class="account-btn"
-            >
-                Login
-            </a>
-
-            <button
-                id="logout"
-                class="account-btn logout-btn"
-                hidden
-            >
-                Logout
-            </button>
-
+            <a href="register.html" id="registerLink" class="account-btn">Register</a>
+            <a href="login.html" id="loginLink" class="account-btn">Login</a>
+            <button id="logout" class="account-btn logout-btn" hidden>Logout</button>
         </div>
-
     </header>
 
-    <!-- NAVIGATION -->
     <nav class="navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -65,76 +35,72 @@
         <a href="#post">Post a Notice</a>
     </nav>
 
-    <!-- SEARCH BAR -->
     <div class="search-container">
-        <input
-            type="search"
-            id="search"
-            placeholder="Search notices and announcements..."
-        >
+        <input type="search" id="search"
+               placeholder="Search notices and announcements...">
     </div>
 
     <main>
-
-        <!-- HOME -->
         <section id="home" class="welcome-section">
             <h1>Campus Notices</h1>
             <p>Welcome, <span id="welcome"></span>!</p>
-            <p>
-                Stay updated with the latest school announcements
-                and deadlines.
-            </p>
+            <p>Stay updated with the latest school announcements and deadlines.</p>
         </section>
 
-        <!-- ABOUT -->
-        <section id="about" class="content-section">
-            <h2>About Us</h2>
-            <p>
-                Campus Notices is a school announcement platform
-                where students and school personnel can view
-                important notices, upcoming deadlines, and updates.
-            </p>
+        <section id="about" class="content-section about-section">
+            <div class="about-icon">🏫</div>
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>
+                    Campus Notices is a school announcement platform
+                    where students and school personnel can view important
+                    notices, upcoming deadlines, and updates.
+                </p>
+            </div>
         </section>
 
-        <!-- NOTICES -->
-        <section id="notices" class="content-section">
-            <h2>Latest Notices</h2>
-            <div id="list" class="notices-grid"></div>
-        </section>
+        <div class="sections-grid">
 
-        <!-- DEADLINES -->
-<section id="deadlines" class="content-section">
-    <h2>Upcoming Deadlines</h2>
+            <section id="notices" class="content-section notices-section">
+                <div class="section-heading">
+                    <h2>📣 Latest Notices</h2>
+                    <a href="#notices" class="view-all">View All →</a>
+                </div>
+                <div id="list" class="notices-grid"></div>
+            </section>
 
-    <div class="deadline-list">
+            <section id="deadlines" class="content-section deadlines-section">
+                <div class="section-heading">
+                    <h2>📅 Upcoming Deadlines</h2>
+                    <a href="#deadlines" class="view-all">View All →</a>
+                </div>
 
-        <div class="deadline-item">
-            <h3>New School ID Application</h3>
-            <p>Application of new School ID's deadline is upcoming.</p>
-            <p class="deadline-date">Deadline: January 20, 2027</p>
+                <div class="deadline-list">
+                    <div class="deadline-item">
+                        <h3>New School ID Application</h3>
+                        <p>Application of new School ID's deadline is upcoming.</p>
+                        <p class="deadline-date">Deadline: January 20, 2027</p>
+                    </div>
+
+                    <div class="deadline-item">
+                        <h3>New School Uniform Measurements</h3>
+                        <p>Schedule for student uniform measurements.</p>
+                        <p class="deadline-date">Deadline: January 20, 2027</p>
+                    </div>
+                </div>
+            </section>
+
         </div>
 
-        <div class="deadline-item">
-            <h3>New School Uniform Measurements</h3>
-            <p>Schedule for student uniform measurements.</p>
-            <p class="deadline-date">Deadline: January 20, 2027</p>
-        </div>
-
-    </div>
-</section>
-
-        <!-- POST A NOTICE -->
-        <section id="post" class="content-section">
-            <h2>Post a Notice</h2>
+        <section id="post" class="content-section post-section">
+            <h2>✉️ Post a Notice</h2>
+            <p class="post-description">
+                Share important announcements with the school community.
+            </p>
 
             <form id="postForm">
-
                 <label for="title">Title</label>
-                <input
-                    type="text"
-                    id="title"
-                    placeholder="Enter notice title"
-                >
+                <input type="text" id="title" placeholder="Enter notice title">
 
                 <label for="category">Category</label>
                 <select id="category">
@@ -147,32 +113,23 @@
                 <input type="date" id="date">
 
                 <label for="message">Message</label>
-                <textarea
-                    id="message"
-                    placeholder="Write your announcement"
-                ></textarea>
+                <textarea id="message"
+                          placeholder="Write your announcement"></textarea>
 
                 <label for="email">Your Email</label>
-                <input
-                    type="email"
-                    id="email"
-                    placeholder="Enter your email"
-                >
+                <input type="email" id="email"
+                       placeholder="Enter your email">
 
                 <button type="submit">Post Notice</button>
-
             </form>
         </section>
-
     </main>
 
-    <!-- FOOTER -->
     <footer>
         <p>© 2026 Anduyan National High School</p>
         <p>Campus Notices Board</p>
     </footer>
 
     <script type="module" src="main.js"></script>
-
 </body>
-  </html>
+</html>
