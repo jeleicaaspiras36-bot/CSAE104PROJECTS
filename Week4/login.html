@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Campus Notices</title>
+
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+    <main>
+        <h1>Login</h1>
+
+        <form id="login" novalidate>
+
+            <label>
+                Email
+                <input type="email" name="email">
+            </label>
+
+            <label>
+                Password
+                <input type="password" name="password">
+            </label>
+
+            <p id="message" class="error"></p>
+
+            <button class="btn" type="submit">
+                Log in
+            </button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="register.html">Register</a>
+        </p>
+
+        <p>
+            <a href="splash.html">Back</a>
+        </p>
+    </main>
+
+    <script src="login.js"></script>
+
+</body>
+</html>
