@@ -1,14 +1,15 @@
 
 :root {
-    --brand: #07552F;
-    --brand-dark: #063D25;
-    --brand-light: #E3F0D5;
-    --accent: #E6C84A;
+    --brand: #176B45;
+    --brand-dark: #104C32;
+    --brand-soft: #E5F3E8;
+    --yellow: #FFD95A;
+    --pink: #F4A6C1;
     --surface: #FFFFFF;
-    --page: #F8F6E8;
-    --text: #172C20;
-    --muted: #68756B;
-    --border: #E2E8DC;
+    --page: #FFF9ED;
+    --text: #293B30;
+    --card-text: #293B30;
+    --border: #E9DFC9;
     --radius: 16px;
 }
 
@@ -31,7 +32,7 @@ body {
 /* HEADER */
 
 .header {
-    background: linear-gradient(120deg, #063D25, #08723D);
+    background: linear-gradient(120deg, #104C32, #238653);
     color: white;
     padding: 20px 5%;
     display: flex;
@@ -39,7 +40,7 @@ body {
     justify-content: space-between;
     gap: 20px;
     flex-wrap: wrap;
-    border-bottom: 4px solid var(--accent);
+    border-bottom: 6px solid var(--yellow);
 }
 
 .school-brand {
@@ -49,26 +50,25 @@ body {
 }
 
 .school-logo {
-    width: 80px;
-    height: 80px;
+    width: 75px;
+    height: 75px;
     object-fit: contain;
     border-radius: 50%;
     background: white;
     padding: 4px;
-    border: 3px solid var(--accent);
+    border: 3px solid var(--yellow);
 }
 
 .school-brand h2 {
     margin: 0;
-    font-size: 25px;
-    font-weight: 700;
+    font-size: 23px;
+    font-weight: 800;
 }
 
 .school-brand p {
-    margin: 2px 0 0;
-    font-size: 15px;
-    color: #E6F0E7;
-    font-style: italic;
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: #E5F3E8;
 }
 
 .account-buttons {
@@ -81,47 +81,47 @@ body {
 .account-btn {
     display: inline-block;
     padding: 10px 17px;
-    border: 1px solid var(--accent);
+    border: 2px solid var(--yellow);
     border-radius: 10px;
     background: transparent;
     color: white;
     text-decoration: none;
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 700;
     cursor: pointer;
     font-family: inherit;
     transition: 0.3s;
 }
 
 .account-btn:hover {
-    background: var(--accent);
+    background: var(--yellow);
     color: var(--brand-dark);
 }
 
 /* NAVIGATION */
 
 .navigation {
-    background: #FFFDF3;
+    background: white;
     padding: 16px 5%;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 35px;
+    gap: 30px;
     flex-wrap: wrap;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 2px solid var(--pink);
     box-shadow: 0 3px 10px rgba(0,0,0,0.04);
 }
 
 .navigation a {
-    color: var(--brand-dark);
+    color: var(--brand);
     text-decoration: none;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 14px;
     transition: 0.3s;
 }
 
 .navigation a:hover {
-    color: #70A84A;
+    color: #D45C86;
 }
 
 /* SEARCH BAR */
@@ -135,18 +135,17 @@ body {
 .search-container input {
     width: 100%;
     padding: 15px 18px;
-    border: 1px solid var(--border);
-    border-radius: 12px;
+    border: 2px solid var(--border);
+    border-radius: 14px;
     background: white;
     color: var(--text);
     font-size: 15px;
     outline: none;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
 }
 
 .search-container input:focus {
     border-color: var(--brand);
-    box-shadow: 0 0 0 3px rgba(7,85,47,0.10);
 }
 
 /* MAIN CONTENT */
@@ -164,17 +163,15 @@ section {
 /* WELCOME SECTION */
 
 .welcome-section {
-    background: linear-gradient(
-        120deg,
-        rgba(4,58,32,0.98),
-        rgba(9,100,54,0.88)
-    );
+    background: linear-gradient(120deg, #176B45, #329665);
     color: white;
     padding: 50px 35px;
     margin-bottom: 25px;
     border-radius: 20px;
-    border-bottom: 6px solid var(--accent);
+    border-bottom: 7px solid var(--yellow);
     box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+    position: relative;
+    overflow: hidden;
 }
 
 .welcome-section h1 {
@@ -192,15 +189,15 @@ section {
 
 .content-section {
     background: var(--surface);
-    padding: 28px;
+    padding: 30px;
     margin-bottom: 25px;
     border: 1px solid var(--border);
     border-radius: 18px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
 }
 
 .content-section h2 {
-    color: var(--brand-dark);
+    color: var(--brand);
     margin-top: 0;
     margin-bottom: 20px;
     font-size: 25px;
@@ -219,15 +216,23 @@ section {
 
 .notices-grid li {
     list-style: none;
-    background: #FFFFFF;
-    color: var(--text);
+    background: white;
+    color: var(--card-text);
     border: 1px solid var(--border);
-    border-left: 7px solid #24834B;
-    border-radius: 14px;
+    border-left: 7px solid var(--brand);
+    border-radius: 15px;
     padding: 22px;
     line-height: 1.7;
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    transition: transform 0.3s, box-shadow 0.3s;
+    transition: 0.3s;
+}
+
+.notices-grid li:nth-child(3n + 2) {
+    border-left-color: var(--pink);
+}
+
+.notices-grid li:nth-child(3n) {
+    border-left-color: var(--yellow);
 }
 
 .notices-grid li:hover {
@@ -244,29 +249,34 @@ section {
 }
 
 .deadline-item {
-    background: linear-gradient(135deg, #F2F5DE, #FFFDF3);
+    background: #FFF3C4;
     padding: 22px;
     border-radius: 16px;
-    border: 1px solid #DCE7CB;
+    border: 1px solid var(--yellow);
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
     transition: 0.3s;
 }
 
-.deadline-item:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 18px rgba(0,0,0,0.09);
+.deadline-item:nth-child(even) {
+    background: #FCE8EF;
+    border-color: var(--pink);
 }
 
 .deadline-item h3 {
     margin-top: 0;
-    color: var(--brand);
+    color: var(--brand-dark);
     font-size: 18px;
 }
 
 .deadline-item p {
     margin-bottom: 0;
     line-height: 1.7;
-    color: var(--muted);
+    color: var(--text);
+}
+
+.deadline-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
 }
 
 /* POST A NOTICE FORM */
@@ -279,7 +289,7 @@ section {
 
 #postForm label {
     font-weight: 700;
-    color: var(--text);
+    color: var(--brand-dark);
     margin-top: 8px;
 }
 
@@ -288,9 +298,9 @@ section {
 #postForm textarea {
     width: 100%;
     padding: 14px;
-    border: 1px solid #D9E0D8;
+    border: 1px solid var(--border);
     border-radius: 11px;
-    background: #FFFFFF;
+    background: white;
     color: var(--text);
     font: inherit;
     transition: 0.3s;
@@ -306,13 +316,13 @@ section {
 #postForm textarea:focus {
     outline: none;
     border-color: var(--brand);
-    box-shadow: 0 0 0 3px rgba(7,85,47,0.10);
+    box-shadow: 0 0 0 3px var(--brand-soft);
 }
 
 #postForm button {
     margin-top: 15px;
     padding: 15px;
-    background: linear-gradient(120deg, #07552F, #087A42);
+    background: var(--brand);
     color: white;
     border: none;
     border-radius: 12px;
@@ -324,18 +334,17 @@ section {
 
 #postForm button:hover {
     background: var(--brand-dark);
-    transform: translateY(-2px);
 }
 
 /* FOOTER */
 
 footer {
-    background: linear-gradient(120deg, #063D25, #08723D);
+    background: var(--brand-dark);
     color: white;
     text-align: center;
     padding: 25px;
     font-size: 14px;
-    border-top: 4px solid var(--accent);
+    border-top: 6px solid var(--pink);
 }
 
 footer p {
@@ -447,3 +456,4 @@ footer p {
         width: 100%;
     }
     }
+        
